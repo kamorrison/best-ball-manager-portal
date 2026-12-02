@@ -1,15 +1,15 @@
 {
   "meta": {
     "cycle": "results",
-    "generated_at": "2026-11-27T15:10:02+00:00",
+    "generated_at": "2026-12-02T02:03:09+00:00",
     "league_key": "best_ball",
     "league_name": "Best Ball",
     "mode": "regular",
     "platform": "sleeper",
     "platform_league_id": "1316086102657884160",
     "season": 2026,
-    "source_week": 11,
-    "week": 11
+    "source_week": 12,
+    "week": 12
   },
   "teams": [
     {
@@ -37,11 +37,12 @@
         "9480",
         "9488"
       ],
-      "points_against": 1215.6,
-      "points_for": 1506.48,
+      "points_against": 1335.14,
+      "points_for": 1676.5,
       "prior_week_points": {
         "1": 170.8,
         "10": 172.94,
+        "11": 113.24,
         "2": 153.58,
         "3": 168.1,
         "4": 111.38,
@@ -54,23 +55,23 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 16
+        "wins": 18
       },
       "roster_id": "1",
       "starters": [
-        "1373",
+        "7523",
         "7594",
-        "3198",
-        "8137",
-        "4981",
-        "11610",
+        "7611",
+        "9488",
+        "8167",
+        "8146",
         "9480",
-        "11647"
+        "8132"
       ],
       "team": "Killa EV ",
       "team_id": "1",
       "waiver_budget_used": 0,
-      "week_points": 113.24
+      "week_points": 170.02
     },
     {
       "eliminated_week": null,
@@ -97,11 +98,12 @@
         "9228",
         "9756"
       ],
-      "points_against": 1213.98,
-      "points_for": 1004.68,
+      "points_against": 1351.42,
+      "points_for": 1071.4,
       "prior_week_points": {
         "1": 105.54,
         "10": 88.46,
+        "11": 77.02,
         "2": 95.98,
         "3": 115.74,
         "4": 65.66,
@@ -112,7 +114,7 @@
         "9": 105.34
       },
       "record": {
-        "losses": 16,
+        "losses": 18,
         "ties": 0,
         "wins": 6
       },
@@ -121,16 +123,16 @@
         "12522",
         "5892",
         "7021",
-        "7564",
         "11625",
+        "7564",
         "7049",
         "1466",
-        "11604"
+        "13286"
       ],
       "team": "tbach24",
       "team_id": "2",
       "waiver_budget_used": 0,
-      "week_points": 77.02
+      "week_points": 66.72
     },
     {
       "eliminated_week": null,
@@ -157,11 +159,12 @@
         "9509",
         "9754"
       ],
-      "points_against": 1218.96,
-      "points_for": 1091.24,
+      "points_against": 1388.98,
+      "points_for": 1210.78,
       "prior_week_points": {
         "1": 95.08,
         "10": 65.66,
+        "11": 72.24,
         "2": 95.92,
         "3": 109.3,
         "4": 146.46,
@@ -172,25 +175,25 @@
         "9": 92.48
       },
       "record": {
-        "losses": 16,
+        "losses": 17,
         "ties": 0,
-        "wins": 6
+        "wins": 7
       },
       "roster_id": "3",
       "starters": [
-        "6797",
-        "11643",
-        "11655",
-        "8148",
-        "11624",
+        "3257",
+        "9509",
+        "8150",
         "11620",
+        "6783",
+        "8148",
         "10859",
-        "7600"
+        "9754"
       ],
       "team": "kmillzbos617",
       "team_id": "3",
       "waiver_budget_used": 0,
-      "week_points": 72.24
+      "week_points": 119.54
     },
     {
       "eliminated_week": null,
@@ -217,11 +220,12 @@
         "9221",
         "9753"
       ],
-      "points_against": 1210.42,
-      "points_for": 1225.64,
+      "points_against": 1338.84,
+      "points_for": 1393.24,
       "prior_week_points": {
         "1": 149.06,
         "10": 100.2,
+        "11": 122.54,
         "2": 85.02,
         "3": 136.9,
         "4": 93.4,
@@ -234,23 +238,23 @@
       "record": {
         "losses": 9,
         "ties": 0,
-        "wins": 13
+        "wins": 15
       },
       "roster_id": "4",
       "starters": [
         "11560",
-        "13345",
         "9221",
-        "7569",
+        "11584",
+        "8112",
         "13294",
-        "10222",
-        "4217",
-        "11584"
+        "7569",
+        "8172",
+        "8408"
       ],
       "team": "alesclub",
       "team_id": "4",
       "waiver_budget_used": 0,
-      "week_points": 122.54
+      "week_points": 167.6
     },
     {
       "eliminated_week": null,
@@ -277,11 +281,12 @@
         "8698",
         "9511"
       ],
-      "points_against": 1178.16,
-      "points_for": 1054.28,
+      "points_against": 1244.88,
+      "points_for": 1191.72,
       "prior_week_points": {
         "1": 118.42,
         "10": 84.46,
+        "11": 61.9,
         "2": 108.58,
         "3": 113.76,
         "4": 111.82,
@@ -294,23 +299,23 @@
       "record": {
         "losses": 15,
         "ties": 0,
-        "wins": 7
+        "wins": 9
       },
       "roster_id": "5",
       "starters": [
-        "421",
-        "4866",
+        "4943",
+        "12507",
         "5967",
-        "8144",
         "11646",
         "13285",
+        "12514",
         "12518",
-        "12507"
+        "8144"
       ],
       "team": "Bunch-a-Punts",
       "team_id": "5",
       "waiver_budget_used": 0,
-      "week_points": 61.9
+      "week_points": 137.44
     },
     {
       "eliminated_week": null,
@@ -337,11 +342,12 @@
         "8210",
         "9508"
       ],
-      "points_against": 1264.64,
-      "points_for": 1356.38,
+      "points_against": 1361.94,
+      "points_for": 1474.22,
       "prior_week_points": {
         "1": 112.36,
         "10": 130.02,
+        "11": 105.8,
         "2": 157.28,
         "3": 110.56,
         "4": 140.58,
@@ -352,25 +358,25 @@
         "9": 123.9
       },
       "record": {
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "wins": 12
+        "wins": 13
       },
       "roster_id": "6",
       "starters": [
         "3294",
+        "12512",
         "7567",
-        "12490",
+        "7525",
         "6786",
-        "10229",
-        "13274",
+        "5872",
         "8210",
-        "7525"
+        "13274"
       ],
       "team": "D-BLOCK",
       "team_id": "6",
       "waiver_budget_used": 0,
-      "week_points": 105.8
+      "week_points": 117.84
     },
     {
       "eliminated_week": null,
@@ -397,11 +403,12 @@
         "96",
         "9758"
       ],
-      "points_against": 1246.56,
-      "points_for": 1147.26,
+      "points_against": 1338.5,
+      "points_for": 1269.9,
       "prior_week_points": {
         "1": 115.86,
         "10": 109.74,
+        "11": 111.96,
         "2": 118.22,
         "3": 83.48,
         "4": 106.66,
@@ -414,23 +421,23 @@
       "record": {
         "losses": 12,
         "ties": 0,
-        "wins": 10
+        "wins": 12
       },
       "roster_id": "7",
       "starters": [
         "9758",
-        "8155",
+        "6813",
         "4199",
-        "4983",
-        "8134",
-        "9504",
-        "12517",
+        "11628",
+        "4039",
+        "2449",
+        "5001",
         "11576"
       ],
       "team": "paulyo5336",
       "team_id": "7",
       "waiver_budget_used": 0,
-      "week_points": 111.96
+      "week_points": 122.64
     },
     {
       "eliminated_week": null,
@@ -457,11 +464,12 @@
         "8205",
         "8228"
       ],
-      "points_against": 1127.88,
-      "points_for": 1235.6,
+      "points_against": 1191.98,
+      "points_for": 1328.06,
       "prior_week_points": {
         "1": 125.76,
         "10": 130.94,
+        "11": 80.38,
         "2": 126.52,
         "3": 120.86,
         "4": 115.42,
@@ -472,25 +480,25 @@
         "9": 104.76
       },
       "record": {
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "wins": 17
+        "wins": 18
       },
       "roster_id": "8",
       "starters": [
         "13269",
+        "12534",
         "5995",
-        "12481",
         "7547",
         "5947",
-        "7526",
-        "5012",
-        "8228"
+        "13298",
+        "12506",
+        "7526"
       ],
       "team": "jdamiani07",
       "team_id": "8",
       "waiver_budget_used": 0,
-      "week_points": 80.38
+      "week_points": 92.46
     },
     {
       "eliminated_week": null,
@@ -517,11 +525,12 @@
         "8138",
         "9502"
       ],
-      "points_against": 1110.5,
-      "points_for": 1238.52,
+      "points_against": 1228.34,
+      "points_for": 1335.82,
       "prior_week_points": {
         "1": 113.26,
         "10": 100.62,
+        "11": 101.0,
         "2": 94.0,
         "3": 95.04,
         "4": 159.16,
@@ -532,25 +541,25 @@
         "9": 123.78
       },
       "record": {
-        "losses": 8,
+        "losses": 10,
         "ties": 0,
         "wins": 14
       },
       "roster_id": "9",
       "starters": [
         "11564",
-        "12527",
+        "8138",
         "13337",
+        "5846",
         "12526",
-        "11631",
         "9502",
         "5844",
-        "8138"
+        "12533"
       ],
       "team": "Blackup",
       "team_id": "9",
       "waiver_budget_used": 0,
-      "week_points": 101.0
+      "week_points": 97.3
     },
     {
       "eliminated_week": null,
@@ -577,11 +586,12 @@
         "9506",
         "9997"
       ],
-      "points_against": 1082.04,
-      "points_for": 1238.08,
+      "points_against": 1174.5,
+      "points_for": 1302.18,
       "prior_week_points": {
         "1": 123.6,
         "10": 143.16,
+        "11": 98.4,
         "2": 117.38,
         "3": 111.78,
         "4": 102.32,
@@ -592,25 +602,25 @@
         "9": 105.68
       },
       "record": {
-        "losses": 6,
+        "losses": 8,
         "ties": 0,
         "wins": 16
       },
       "roster_id": "10",
       "starters": [
-        "8183",
+        "5849",
         "4034",
-        "11575",
-        "2216",
+        "11581",
+        "9997",
         "11632",
-        "9487",
-        "10236",
-        "9997"
+        "13296",
+        "11603",
+        "12492"
       ],
       "team": "BITE",
       "team_id": "10",
       "waiver_budget_used": 0,
-      "week_points": 98.4
+      "week_points": 64.1
     },
     {
       "eliminated_week": null,
@@ -637,11 +647,12 @@
         "8136",
         "9224"
       ],
-      "points_against": 1301.04,
-      "points_for": 1245.34,
+      "points_against": 1468.64,
+      "points_for": 1373.76,
       "prior_week_points": {
         "1": 165.3,
         "10": 124.7,
+        "11": 74.0,
         "2": 88.5,
         "3": 104.98,
         "4": 103.48,
@@ -652,25 +663,25 @@
         "9": 118.78
       },
       "record": {
-        "losses": 12,
+        "losses": 13,
         "ties": 0,
-        "wins": 10
+        "wins": 11
       },
       "roster_id": "11",
       "starters": [
-        "12508",
+        "6804",
+        "11586",
         "6790",
-        "9224",
-        "11635",
         "13279",
-        "6801",
-        "13330",
-        "6794"
+        "6794",
+        "11635",
+        "8111",
+        "10219"
       ],
       "team": "Bolle425",
       "team_id": "11",
       "waiver_budget_used": 0,
-      "week_points": 74.0
+      "week_points": 128.42
     },
     {
       "eliminated_week": null,
@@ -697,11 +708,12 @@
         "9486",
         "9493"
       ],
-      "points_against": 1236.14,
-      "points_for": 1062.42,
+      "points_against": 1358.78,
+      "points_for": 1154.36,
       "prior_week_points": {
         "1": 118.8,
         "10": 80.56,
+        "11": 69.9,
         "2": 88.48,
         "3": 90.7,
         "4": 123.42,
@@ -712,7 +724,7 @@
         "9": 91.94
       },
       "record": {
-        "losses": 17,
+        "losses": 19,
         "ties": 0,
         "wins": 5
       },
@@ -730,7 +742,7 @@
       "team": "EmergencyUnit",
       "team_id": "12",
       "waiver_budget_used": 0,
-      "week_points": 69.9
+      "week_points": 91.94
     }
   ],
   "matchups": [
@@ -738,27 +750,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 42.16,
+      "margin": 28.36,
       "matchup_id": "1",
-      "opponent": "jdamiani07",
-      "opponent_id": "8",
-      "opponent_score": 80.38,
+      "opponent": "BITE",
+      "opponent_id": "10",
+      "opponent_score": 64.1,
       "result": "WIN",
-      "score": 122.54,
-      "team": "alesclub",
-      "team_id": "4"
-    },
-    {
-      "data_status": {
-        "score": "ACTUAL"
-      },
-      "margin": -42.16,
-      "matchup_id": "1",
-      "opponent": "alesclub",
-      "opponent_id": "4",
-      "opponent_score": 122.54,
-      "result": "LOSS",
-      "score": 80.38,
+      "score": 92.46,
       "team": "jdamiani07",
       "team_id": "8"
     },
@@ -766,13 +764,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 28.5,
-      "matchup_id": "2",
-      "opponent": "EmergencyUnit",
-      "opponent_id": "12",
-      "opponent_score": 69.9,
-      "result": "WIN",
-      "score": 98.4,
+      "margin": -28.36,
+      "matchup_id": "1",
+      "opponent": "jdamiani07",
+      "opponent_id": "8",
+      "opponent_score": 92.46,
+      "result": "LOSS",
+      "score": 64.1,
       "team": "BITE",
       "team_id": "10"
     },
@@ -780,41 +778,27 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -28.5,
+      "margin": 39.18,
       "matchup_id": "2",
-      "opponent": "BITE",
-      "opponent_id": "10",
-      "opponent_score": 98.4,
-      "result": "LOSS",
-      "score": 69.9,
-      "team": "EmergencyUnit",
-      "team_id": "12"
-    },
-    {
-      "data_status": {
-        "score": "ACTUAL"
-      },
-      "margin": 3.02,
-      "matchup_id": "3",
       "opponent": "Bolle425",
       "opponent_id": "11",
-      "opponent_score": 74.0,
+      "opponent_score": 128.42,
       "result": "WIN",
-      "score": 77.02,
-      "team": "tbach24",
-      "team_id": "2"
+      "score": 167.6,
+      "team": "alesclub",
+      "team_id": "4"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -3.02,
-      "matchup_id": "3",
-      "opponent": "tbach24",
-      "opponent_id": "2",
-      "opponent_score": 77.02,
+      "margin": -39.18,
+      "matchup_id": "2",
+      "opponent": "alesclub",
+      "opponent_id": "4",
+      "opponent_score": 167.6,
       "result": "LOSS",
-      "score": 74.0,
+      "score": 128.42,
       "team": "Bolle425",
       "team_id": "11"
     },
@@ -822,27 +806,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -6.16,
-      "matchup_id": "4",
-      "opponent": "paulyo5336",
-      "opponent_id": "7",
-      "opponent_score": 111.96,
-      "result": "LOSS",
-      "score": 105.8,
-      "team": "D-BLOCK",
-      "team_id": "6"
-    },
-    {
-      "data_status": {
-        "score": "ACTUAL"
-      },
-      "margin": 6.16,
-      "matchup_id": "4",
-      "opponent": "D-BLOCK",
-      "opponent_id": "6",
-      "opponent_score": 105.8,
+      "margin": 30.7,
+      "matchup_id": "3",
+      "opponent": "EmergencyUnit",
+      "opponent_id": "12",
+      "opponent_score": 91.94,
       "result": "WIN",
-      "score": 111.96,
+      "score": 122.64,
       "team": "paulyo5336",
       "team_id": "7"
     },
@@ -850,27 +820,41 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 51.34,
-      "matchup_id": "5",
-      "opponent": "Bunch-a-Punts",
-      "opponent_id": "5",
-      "opponent_score": 61.9,
-      "result": "WIN",
-      "score": 113.24,
-      "team": "Killa EV ",
-      "team_id": "1"
+      "margin": -30.7,
+      "matchup_id": "3",
+      "opponent": "paulyo5336",
+      "opponent_id": "7",
+      "opponent_score": 122.64,
+      "result": "LOSS",
+      "score": 91.94,
+      "team": "EmergencyUnit",
+      "team_id": "12"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -51.34,
-      "matchup_id": "5",
-      "opponent": "Killa EV ",
-      "opponent_id": "1",
-      "opponent_score": 113.24,
+      "margin": -70.72,
+      "matchup_id": "4",
+      "opponent": "Bunch-a-Punts",
+      "opponent_id": "5",
+      "opponent_score": 137.44,
       "result": "LOSS",
-      "score": 61.9,
+      "score": 66.72,
+      "team": "tbach24",
+      "team_id": "2"
+    },
+    {
+      "data_status": {
+        "score": "ACTUAL"
+      },
+      "margin": 70.72,
+      "matchup_id": "4",
+      "opponent": "tbach24",
+      "opponent_id": "2",
+      "opponent_score": 66.72,
+      "result": "WIN",
+      "score": 137.44,
       "team": "Bunch-a-Punts",
       "team_id": "5"
     },
@@ -878,29 +862,57 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -28.76,
-      "matchup_id": "6",
+      "margin": 20.54,
+      "matchup_id": "5",
       "opponent": "Blackup",
       "opponent_id": "9",
-      "opponent_score": 101.0,
-      "result": "LOSS",
-      "score": 72.24,
-      "team": "kmillzbos617",
-      "team_id": "3"
+      "opponent_score": 97.3,
+      "result": "WIN",
+      "score": 117.84,
+      "team": "D-BLOCK",
+      "team_id": "6"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 28.76,
+      "margin": -20.54,
+      "matchup_id": "5",
+      "opponent": "D-BLOCK",
+      "opponent_id": "6",
+      "opponent_score": 117.84,
+      "result": "LOSS",
+      "score": 97.3,
+      "team": "Blackup",
+      "team_id": "9"
+    },
+    {
+      "data_status": {
+        "score": "ACTUAL"
+      },
+      "margin": 50.48,
       "matchup_id": "6",
       "opponent": "kmillzbos617",
       "opponent_id": "3",
-      "opponent_score": 72.24,
+      "opponent_score": 119.54,
       "result": "WIN",
-      "score": 101.0,
-      "team": "Blackup",
-      "team_id": "9"
+      "score": 170.02,
+      "team": "Killa EV ",
+      "team_id": "1"
+    },
+    {
+      "data_status": {
+        "score": "ACTUAL"
+      },
+      "margin": -50.48,
+      "matchup_id": "6",
+      "opponent": "Killa EV ",
+      "opponent_id": "1",
+      "opponent_score": 170.02,
+      "result": "LOSS",
+      "score": 119.54,
+      "team": "kmillzbos617",
+      "team_id": "3"
     }
   ],
   "power_rankings": [],
@@ -909,134 +921,136 @@
     "best_ball_context": [
       {
         "data_status": "ACTUAL",
-        "optimal_score": 113.24,
+        "optimal_score": 170.02,
         "spike_week_players": [
           "Chuba Hubbard",
-          "George Pickens"
+          "Jaxon Smith-Njigba",
+          "Rhamondre Stevenson"
         ],
         "team": "Killa EV ",
-        "total_roster_production": 140.74,
-        "unused_production": 27.5
+        "total_roster_production": 210.94,
+        "unused_production": 40.92
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 77.02,
+        "optimal_score": 66.72,
         "spike_week_players": [
-          "Cam Ward",
-          "Travis Kelce"
+          "Bryce Young",
+          "Cam Ward"
         ],
         "team": "tbach24",
-        "total_roster_production": 111.04,
-        "unused_production": 34.02
+        "total_roster_production": 96.18,
+        "unused_production": 29.46
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 72.24,
+        "optimal_score": 119.54,
         "spike_week_players": [
-          "Justin Herbert"
+          "Bijan Robinson",
+          "Rome Odunze"
         ],
         "team": "kmillzbos617",
-        "total_roster_production": 103.08,
-        "unused_production": 30.84
+        "total_roster_production": 124.2,
+        "unused_production": 4.66
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 122.54,
+        "optimal_score": 167.6,
         "spike_week_players": [
-          "Jahmyr Gibbs",
-          "Jonah Coleman"
+          "Bucky Irving",
+          "Caleb Williams",
+          "Jahmyr Gibbs"
         ],
         "team": "alesclub",
-        "total_roster_production": 133.24,
-        "unused_production": 10.7
+        "total_roster_production": 201.2,
+        "unused_production": 33.6
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 61.9,
-        "spike_week_players": [],
-        "team": "Bunch-a-Punts",
-        "total_roster_production": 65.8,
-        "unused_production": 3.9
-      },
-      {
-        "data_status": "ACTUAL",
-        "optimal_score": 105.8,
+        "optimal_score": 137.44,
         "spike_week_players": [
-          "CeeDee Lamb",
+          "Jalen Coker",
+          "Malachi Fields"
+        ],
+        "team": "Bunch-a-Punts",
+        "total_roster_production": 149.94,
+        "unused_production": 12.5
+      },
+      {
+        "data_status": "ACTUAL",
+        "optimal_score": 117.84,
+        "spike_week_players": [
           "Dak Prescott",
-          "Jared Goff",
-          "Patrick Mahomes"
+          "DeVonta Smith"
         ],
         "team": "D-BLOCK",
-        "total_roster_production": 163.32,
-        "unused_production": 57.52
+        "total_roster_production": 151.02,
+        "unused_production": 33.18
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 111.96,
+        "optimal_score": 122.64,
         "spike_week_players": [
-          "C.J. Stroud"
+          "C.J. Stroud",
+          "Jonathan Taylor"
         ],
         "team": "paulyo5336",
-        "total_roster_production": 162.62,
-        "unused_production": 50.66
+        "total_roster_production": 156.46,
+        "unused_production": 33.82
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 80.38,
-        "spike_week_players": [
-          "Fernando Mendoza"
-        ],
-        "team": "jdamiani07",
-        "total_roster_production": 98.24,
-        "unused_production": 17.86
-      },
-      {
-        "data_status": "ACTUAL",
-        "optimal_score": 101.0,
-        "spike_week_players": [
-          "Ashton Jeanty",
-          "Emmett Johnson"
-        ],
-        "team": "Blackup",
-        "total_roster_production": 124.8,
-        "unused_production": 23.8
-      },
-      {
-        "data_status": "ACTUAL",
-        "optimal_score": 98.4,
-        "spike_week_players": [
-          "Brock Purdy"
-        ],
-        "team": "BITE",
-        "total_roster_production": 115.0,
-        "unused_production": 16.6
-      },
-      {
-        "data_status": "ACTUAL",
-        "optimal_score": 74.0,
+        "optimal_score": 92.46,
         "spike_week_players": [],
-        "team": "Bolle425",
-        "total_roster_production": 91.0,
-        "unused_production": 17.0
+        "team": "jdamiani07",
+        "total_roster_production": 125.7,
+        "unused_production": 33.24
       },
       {
         "data_status": "ACTUAL",
-        "optimal_score": 69.9,
+        "optimal_score": 97.3,
+        "spike_week_players": [],
+        "team": "Blackup",
+        "total_roster_production": 126.4,
+        "unused_production": 29.1
+      },
+      {
+        "data_status": "ACTUAL",
+        "optimal_score": 64.1,
+        "spike_week_players": [],
+        "team": "BITE",
+        "total_roster_production": 75.1,
+        "unused_production": 11.0
+      },
+      {
+        "data_status": "ACTUAL",
+        "optimal_score": 128.42,
+        "spike_week_players": [
+          "Blake Corum",
+          "Chris Rodriguez Jr.",
+          "D'Andre Swift"
+        ],
+        "team": "Bolle425",
+        "total_roster_production": 142.42,
+        "unused_production": 14.0
+      },
+      {
+        "data_status": "ACTUAL",
+        "optimal_score": 91.94,
         "spike_week_players": [
           "Javonte Williams"
         ],
         "team": "EmergencyUnit",
-        "total_roster_production": 88.28,
-        "unused_production": 18.38
+        "total_roster_production": 106.46,
+        "unused_production": 14.52
       }
     ],
     "note": "No start/sit penalty is applied."
   },
   "trade_activity": {
     "completed_count": 0,
-    "as_of": "2026-11-27T15:11:24.845649Z",
-    "through_week": 12
+    "as_of": "2026-12-02T02:03:07.559593Z",
+    "through_week": 13
   },
   "prediction_accuracy": {
     "status": "UNAVAILABLE",
